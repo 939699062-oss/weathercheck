@@ -1,0 +1,41 @@
+{
+  "network": "studionet",
+  "chain_id": 61999,
+  "wallet": "0x98D18249C80B2b928C8961C44d315E1470acbeE1",
+  "schema_checked_at": "2026-12-08T01:59:48.742Z",
+  "deploy_tx_hash": "0x790a60a4ac71f1ba911bebb83ce7fe78e32ac61186077b7647bfcfd1564baaa8",
+  "deploy_receipt": {
+    "tx_execution_result": "FINISHED_WITH_RETURN",
+    "contract_address": "0x3Ac1D50FfAd1D4E8444DA3339D0838aF8875Fc86",
+    "success": true
+  },
+  "contract_address": "0x3Ac1D50FfAd1D4E8444DA3339D0838aF8875Fc86",
+  "live_temp_celsius_at_check": 30.6,
+  "submit_tx_hash": "0x554be3a044d4861e0e95b977ff5fc1a04858976021c97ce30e6fde6b611160c1",
+  "submit_success": true,
+  "run_check_tx_hash": "0xf2c0f97825c366b1a7e65f370a56e824e7d4833bbe20a17e66c00243fbac32dd",
+  "run_check_success": true,
+  "run_check_execution": "FINISHED_WITH_RETURN",
+  "live_check": {
+    "check_id": 0,
+    "city": "Singapore",
+    "source_url": "https://api.open-meteo.com/v1/forecast?latitude=1.35&longitude=103.82&current=temperature_2m",
+    "claimed_temp_tenths": 10306,
+    "claimed_temp_celsius": 30.6,
+    "tolerance_tenths": 20,
+    "verdict": {
+      "city": "Singapore",
+      "claimed_temp_tenths": 10306,
+      "extracted_temp_tenths": 10306,
+      "reasoning": "The extracted temperature for Singapore is 30.6°C, which encodes to 10306, exactly matching the claimed temperature.",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=1.35&longitude=103.82&current=temperature_2m",
+      "status": "checked",
+      "submitter": "0x98D18249C80B2b928C8961C44d315E1470acbeE1",
+      "tolerance_tenths": 20,
+      "verdict": "match"
+    },
+    "verdicts": {
+      "0": "match"
+    }
+  }
+}

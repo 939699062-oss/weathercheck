@@ -1,0 +1,41 @@
+{
+  "network": "studionet",
+  "chain_id": 61999,
+  "wallet": "0x98D18249C80B2b928C8961C44d315E1470acbeE1",
+  "schema_checked_at": "2026-12-17T02:28:54.353Z",
+  "deploy_tx_hash": "0x2760bd978c63142e6c273c610a2d2aa26d770e6abde123718e8adecf086ab064",
+  "deploy_receipt": {
+    "tx_execution_result": "FINISHED_WITH_RETURN",
+    "contract_address": "0xf3FD60A70f4d670Ec27991cee0573F4C288C51c0",
+    "success": true
+  },
+  "contract_address": "0xf3FD60A70f4d670Ec27991cee0573F4C288C51c0",
+  "live_temp_celsius_at_check": 25.9,
+  "submit_tx_hash": "0xe54d36d23e87c4c0af624afe05e4e592924491638bf30a7cd5a26a82660d934d",
+  "submit_success": true,
+  "run_check_tx_hash": "0x6ae2a563e6c9099c652cee24253413d447b2f1437e32bc5cd08d26e42c4fa512",
+  "run_check_success": true,
+  "run_check_execution": "FINISHED_WITH_RETURN",
+  "live_check": {
+    "check_id": 0,
+    "city": "Singapore",
+    "source_url": "https://api.open-meteo.com/v1/forecast?latitude=1.35&longitude=103.82&current=temperature_2m",
+    "claimed_temp_tenths": 10259,
+    "claimed_temp_celsius": 25.9,
+    "tolerance_tenths": 20,
+    "verdict": {
+      "city": "Singapore",
+      "claimed_temp_tenths": 10259,
+      "extracted_temp_tenths": 10260,
+      "reasoning": "The page lists temperature_2m as 26.0 °C, encoding to 10260, which is within the ±20 tenths tolerance of the claimed 10259.",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=1.35&longitude=103.82&current=temperature_2m",
+      "status": "checked",
+      "submitter": "0x98D18249C80B2b928C8961C44d315E1470acbeE1",
+      "tolerance_tenths": 20,
+      "verdict": "match"
+    },
+    "verdicts": {
+      "0": "match"
+    }
+  }
+}

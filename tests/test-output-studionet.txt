@@ -1,0 +1,11 @@
+PASS submit_and_views
+PASS submit_validation
+PASS run_check_match
+PASS run_check_mismatch
+PASS run_check_guards
+PASS validator_rejects_disagreement
+PASS mislabeled_extraction_is_corrected
+PASS validator_rejects_off_list_verdict
+PASS reasoning_is_truncated
+
+9 passed, 0 failed
